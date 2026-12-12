@@ -11,7 +11,28 @@ holding.
 Built for the CoinGecko × Superteam "Long Tail" hackathon (AI agents with
 CoinGecko data on Solana).
 
-<!-- Screenshots: add 2-4 here before submission (home, brief, watchlist, wallet) -->
+**Live app: https://solana-long-tail-scout.vercel.app**
+
+## Screenshots
+
+Trending and new Solana pools, live from CoinGecko:
+
+![Home: trending Solana pools](docs/screenshots/home.png)
+
+One-page due-diligence brief with the transparent risk score — every
+deduction names the CoinGecko field it came from:
+
+![Token brief with transparent risk score](docs/screenshots/brief.png)
+
+Watchlist "why did it move" report, computed line by line from named
+CoinGecko fields:
+
+![Watchlist why-did-it-move report](docs/screenshots/watchlist.png)
+
+Read-only wallet view — paste any public Solana address, no connection, no
+signature:
+
+![Read-only wallet holdings](docs/screenshots/wallet.png)
 
 ## Run it locally
 
@@ -20,6 +41,13 @@ npm install
 cp .env.example .env.local   # then paste your CoinGecko API key
 npm run dev                  # http://localhost:3000
 ```
+
+Environment variables (see `.env.example`):
+
+| Variable | Required | Purpose |
+| --- | --- | --- |
+| `COINGECKO_API_KEY` | For live data | CoinGecko Analyst/Pro API key, server-side only |
+| `SOLANA_RPC_URL` | Optional | Your own Solana RPC endpoint for the wallet page |
 
 Without a key the app still runs: it serves captured CoinGecko responses and
 shows a "Demo data" badge, so you can evaluate the UI before wiring a key.
