@@ -17,22 +17,22 @@ CoinGecko data on Solana).
 
 Trending and new Solana pools, live from CoinGecko:
 
-![Home: trending Solana pools](docs/screenshots/home.png)
+![Home: trending Solana pools](https://solana-long-tail-scout.vercel.app/screenshots/home.png)
 
 One-page due-diligence brief with the transparent risk score — every
 deduction names the CoinGecko field it came from:
 
-![Token brief with transparent risk score](docs/screenshots/brief.png)
+![Token brief with transparent risk score](https://solana-long-tail-scout.vercel.app/screenshots/brief.png)
 
 Watchlist "why did it move" report, computed line by line from named
 CoinGecko fields:
 
-![Watchlist why-did-it-move report](docs/screenshots/watchlist.png)
+![Watchlist why-did-it-move report](https://solana-long-tail-scout.vercel.app/screenshots/watchlist.png)
 
 Read-only wallet view — paste any public Solana address, no connection, no
 signature:
 
-![Read-only wallet holdings](docs/screenshots/wallet.png)
+![Read-only wallet holdings](https://solana-long-tail-scout.vercel.app/screenshots/wallet.png)
 
 ## Run it locally
 
